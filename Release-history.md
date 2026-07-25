@@ -1,4 +1,5 @@
 | Version | Notes |
 |---------|-------|
+| 1.1.0 | The measurement core is now shared by three shells: the extension popup, a bookmarklet, and a console snippet (the latter two are installable from [the docs site](https://uhop.github.io/page-dom-stats/) and work in any browser). New DOM stats: element/text split, hidden nodes (`display: none` subtrees), shadow DOM roots and nodes, iframes (same-origin measured, cross-origin counted), top tags by frequency, 95th-percentile depth and fan-out, max attributes, inline `style` attributes. New CSS stats: adopted style sheets (document and shadow). New Performance section: TTFB, DOMContentLoaded, load, FCP, LCP, CLS, requests and transferred bytes by type, fonts, JS heap (Chrome). Values are annotated with Lighthouse-guidance verdicts where exceeded. Fixed: popup charset (mojibake in top tags), units kept on one line next to values. |
 | 1.0.1 | The element paths are hidden by default so they don't clutter the display. Scripts are counted. Internal scripts and style elements are counted separately. Long URLs are word-broken. |
 | 1.0 | The initial release. |
